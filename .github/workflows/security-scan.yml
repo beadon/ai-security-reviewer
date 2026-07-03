@@ -48,7 +48,7 @@ jobs:
           njsscan --json . > /tmp/njsscan.json 2>/dev/null || true
 
       - name: Checkov (IaC)
-        uses: bridgecrewio/checkov-action@4048c972aae68d0b983a48bb3479aab2d877b898  # v12
+        uses: bridgecrewio/checkov-action@a7683e7b72a04503521247973281ec8142e1ac1f  # v12
         with:
           output_format: json
           output_file_path: /tmp/checkov.json
