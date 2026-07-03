@@ -63,7 +63,7 @@ jobs:
         continue-on-error: true
 
       - name: Trivy config scan
-        uses: aquasecurity/trivy-action@314ff8b43182423b84c50b1670b0e10f858f2d98  # master (2026-05-15)
+        uses: aquasecurity/trivy-action@c07df6fec6fa692e6fd1200d50aaa1fdd66f03c8  # master (2026-05-15)
         with:
           scan-type: config
           format: json
